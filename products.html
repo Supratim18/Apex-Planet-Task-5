@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoply — Products</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JS (only once, use defer) -->
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Shoply</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="product-section">
+      <h2>Our Products</h2>
+      <div id="grid" class="grid">
+        <!-- Products will be rendered here -->
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <h3>Your Cart (<span id="cart-count">0</span>)</h3>
+      <div id="cart-items" class="cart-items">
+        <!-- Cart items will appear here -->
+      </div>
+      <div class="cart-total">
+        <h4>Total: <span id="total">₹0</span></h4>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 <strong>Shoply</strong>. All rights reserved.</p>
+  </footer>
+</body>
+</html>
